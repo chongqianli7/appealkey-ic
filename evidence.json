@@ -1,0 +1,213 @@
+{
+  "network": 61999,
+  "transactions": [
+    {
+      "hash": "0xeea61631574a0512718628ac94a2010d6ca92aee73013b6a0cd20b271091be58",
+      "method": "deploy",
+      "args": [],
+      "signer": "0xA3FA2CDe59DAaA3BD8e732e07Be1120669B9B3AA"
+    },
+    {
+      "hash": "0x85953f0e69093973f8bf51dfd10bf8b86f7065573e3a30db91e08df4ae766ce9",
+      "method": "open_case",
+      "args": [
+        "Archive",
+        "The archive is open on Saturdays only. Every visitor must reserve a seat before arriving. Admission costs nothing.",
+        "[\"There is no charge to enter the archive.\",\"Visitors must book a place in advance.\",\"The building welcomes visitors every Sunday.\"]",
+        0,
+        9,
+        70,
+        "[[\"0x58172c5c1101ffbd0d048cedaf4ddf17e7638c19\",0,6],[\"0x77325b80c5c00a1cb886ec0ced9039e606f0d9b6\",1,6]]"
+      ],
+      "signer": "0xA3FA2CDe59DAaA3BD8e732e07Be1120669B9B3AA"
+    },
+    {
+      "hash": "0x00bc832dd80e74aedc92d69e9986be744237e661d5d63b61a69be3671f35c049",
+      "method": "confirm",
+      "args": [
+        "0xa3fa2cde59daaa3bd8e732e07be1120669b9b3aa/Archive",
+        true
+      ],
+      "signer": "0x58172C5C1101ffBD0D048CedaF4Ddf17e7638c19"
+    },
+    {
+      "hash": "0x56303c953b93826ff96003df738ea5f2d9ea2910f416c4a6b9f2c8d2a62367a1",
+      "method": "confirm",
+      "args": [
+        "0xa3fa2cde59daaa3bd8e732e07be1120669b9b3aa/Archive",
+        true
+      ],
+      "signer": "0x77325b80C5C00A1Cb886EC0ced9039e606f0d9B6"
+    },
+    {
+      "hash": "0x597d6d1ff645ac40d1640b1de25e695167c4b15b608503965ea5bc715f9a32ab",
+      "method": "decide",
+      "args": [
+        "0xa3fa2cde59daaa3bd8e732e07be1120669b9b3aa/Archive"
+      ],
+      "signer": "0x58172C5C1101ffBD0D048CedaF4Ddf17e7638c19"
+    },
+    {
+      "hash": "0xfccb701a2aa9a8ad4a3f790c824c59da3b8639ea3c2c60f974e9d0ba9dbc14e5",
+      "method": "claim",
+      "args": [
+        "0xa3fa2cde59daaa3bd8e732e07be1120669b9b3aa/Archive"
+      ],
+      "signer": "0x77325b80C5C00A1Cb886EC0ced9039e606f0d9B6"
+    },
+    {
+      "hash": "0x4dde294f9fed6b7725cd2ae718ee182ab3e86b2536d71d6ba98cbc12f0cf5a64",
+      "method": "open_case",
+      "args": [
+        "Ferry",
+        "On weekdays the ferry makes exactly two crossings, both before noon. There is no weekend service.",
+        "[\"One ferry leaves every Saturday.\",\"Both weekday departures take place in the morning.\",\"A weekday afternoon crossing is available.\"]",
+        0,
+        9,
+        70,
+        "[[\"0x58172c5c1101ffbd0d048cedaf4ddf17e7638c19\",0,6],[\"0x77325b80c5c00a1cb886ec0ced9039e606f0d9b6\",1,6]]"
+      ],
+      "signer": "0xA3FA2CDe59DAaA3BD8e732e07Be1120669B9B3AA"
+    },
+    {
+      "hash": "0x1293afaf0eec8157e3a6af8ec4afb62e4f490da6e0d867ebf462139994fdf597",
+      "method": "confirm",
+      "args": [
+        "0xa3fa2cde59daaa3bd8e732e07be1120669b9b3aa/Ferry",
+        true
+      ],
+      "signer": "0x77325b80C5C00A1Cb886EC0ced9039e606f0d9B6"
+    },
+    {
+      "hash": "0xbe50f5bb24cd89b7d47abf4bf7777d398a3bfa0e8d29eb2291d02aaf244aa7b2",
+      "method": "confirm",
+      "args": [
+        "0xa3fa2cde59daaa3bd8e732e07be1120669b9b3aa/Ferry",
+        true
+      ],
+      "signer": "0x58172C5C1101ffBD0D048CedaF4Ddf17e7638c19"
+    },
+    {
+      "hash": "0x1313f57ae48f0e84c0444f6dfe588a92ad3275355879664b5bf9947d07db0cde",
+      "method": "decide",
+      "args": [
+        "0xa3fa2cde59daaa3bd8e732e07be1120669b9b3aa/Ferry"
+      ],
+      "signer": "0xA3FA2CDe59DAaA3BD8e732e07Be1120669B9B3AA"
+    }
+  ],
+  "address": "0xb0E36dF2aB5FAC5c623b66aA0e3C3e1136e75701",
+  "reads": [
+    {
+      "method": "appeal",
+      "args": [
+        "0xa3fa2cde59daaa3bd8e732e07be1120669b9b3aa/Archive"
+      ],
+      "expected": {
+        "accepted": [
+          0,
+          1
+        ],
+        "mask": [
+          "YES",
+          "YES",
+          "NO"
+        ],
+        "members": {
+          "0x58172c5c1101ffbd0d048cedaf4ddf17e7638c19": {
+            "base": 6,
+            "before": 7,
+            "before_pass": true,
+            "choice": 0,
+            "confirmed": true,
+            "passed": true,
+            "points": 7
+          },
+          "0x77325b80c5c00a1cb886ec0ced9039e606f0d9b6": {
+            "base": 6,
+            "before": 6,
+            "before_pass": false,
+            "choice": 1,
+            "confirmed": true,
+            "passed": true,
+            "points": 7
+          }
+        },
+        "options": [
+          "There is no charge to enter the archive.",
+          "Visitors must book a place in advance.",
+          "The building welcomes visitors every Sunday."
+        ],
+        "original": 0,
+        "other_items": 9,
+        "passage": "The archive is open on Saturdays only. Every visitor must reserve a seat before arriving. Admission costs nothing.",
+        "phase": "FINAL",
+        "ruling": "MULTIPLE",
+        "threshold": 70,
+        "total": 10
+      }
+    },
+    {
+      "method": "credit",
+      "args": [
+        "0xa3fa2cde59daaa3bd8e732e07be1120669b9b3aa/Archive",
+        "0x77325b80c5c00a1cb886ec0ced9039e606f0d9b6"
+      ],
+      "expected": {
+        "case": "0xa3fa2cde59daaa3bd8e732e07be1120669b9b3aa/Archive",
+        "holder": "0x77325b80c5c00a1cb886ec0ced9039e606f0d9b6",
+        "points": 7,
+        "threshold": 70,
+        "total": 10
+      }
+    },
+    {
+      "method": "appeal",
+      "args": [
+        "0xa3fa2cde59daaa3bd8e732e07be1120669b9b3aa/Ferry"
+      ],
+      "expected": {
+        "accepted": [
+          1
+        ],
+        "mask": [
+          "NO",
+          "YES",
+          "NO"
+        ],
+        "members": {
+          "0x58172c5c1101ffbd0d048cedaf4ddf17e7638c19": {
+            "base": 6,
+            "before": 7,
+            "before_pass": true,
+            "choice": 0,
+            "confirmed": true,
+            "passed": false,
+            "points": 6
+          },
+          "0x77325b80c5c00a1cb886ec0ced9039e606f0d9b6": {
+            "base": 6,
+            "before": 6,
+            "before_pass": false,
+            "choice": 1,
+            "confirmed": true,
+            "passed": true,
+            "points": 7
+          }
+        },
+        "options": [
+          "One ferry leaves every Saturday.",
+          "Both weekday departures take place in the morning.",
+          "A weekday afternoon crossing is available."
+        ],
+        "original": 0,
+        "other_items": 9,
+        "passage": "On weekdays the ferry makes exactly two crossings, both before noon. There is no weekend service.",
+        "phase": "FINAL",
+        "ruling": "CORRECTED",
+        "threshold": 70,
+        "total": 10
+      }
+    }
+  ]
+}
